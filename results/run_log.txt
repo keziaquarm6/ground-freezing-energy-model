@@ -1,0 +1,11 @@
+Stefan number = 0.3593, lambda = 0.4014
+dx= 0.040 m  front=2.4878 m  exact=2.4912 m  abs err=0.0034 m (0.14 %)
+dx= 0.020 m  front=2.4896 m  exact=2.4912 m  abs err=0.0016 m (0.07 %)
+dx= 0.010 m  front=2.4905 m  exact=2.4912 m  abs err=0.0007 m (0.03 %)
+dx= 0.005 m  front=2.4908 m  exact=2.4912 m  abs err=0.0004 m (0.02 %)
+Energy extracted (boundary history) = 342.104 MJ/m2; from final profile = 342.104 MJ/m2; difference = 0.00 %
+Energy to freeze 1 m3 from +5 C to -10 C: 152.4 MJ = 42.3 kWh; latent share = 77 %
+day   7: analytical 0.695 m, numerical 0.694 m
+day  30: analytical 1.438 m, numerical 1.438 m
+day  60: analytical 2.034 m, numerical 2.034 m
+day  90: analytical 2.491 m, numerical 2.491 m
